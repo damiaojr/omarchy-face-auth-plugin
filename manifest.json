@@ -4,7 +4,8 @@
   "name": "Face Auth",
   "version": "1.0.1",
   "author": "anansi",
-  "description": "Active IR face authentication controls and enrollment",
+  "license": "MIT",
+  "description": "Control Windows Hello–style active 850 nm IR face authentication from the Omarchy bar. Check daemon and lid readiness, toggle unlock on or off, run instant verification tests, and enroll or manage face templates with live en/pt-BR translations.",
   "kinds": [
     "bar-widget"
   ],
@@ -13,7 +14,7 @@
   },
   "barWidget": {
     "displayName": "Face Auth",
-    "description": "Active IR face authentication controls and enrollment",
+    "description": "Control Windows Hello–style active 850 nm IR face authentication from the Omarchy bar. Check daemon and lid readiness, toggle unlock on or off, run instant verification tests, and enroll or manage face templates with live en/pt-BR translations.",
     "category": "System",
     "allowMultiple": false,
     "defaultSection": "tray"
